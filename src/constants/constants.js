@@ -56,7 +56,7 @@ export const navLinks = [
 
 const services = [
   {
-    title: "Full Stack Developer",
+    title: "Senior AI and Full Stack Developer",
     icon: web,
   },
   {
@@ -331,13 +331,22 @@ const projects = [
 
 const experiences = [
   {
+    title: "Senior AI and Full Stack Developer",
+    company_name: "MyChoice Financials (InsurTech Startup)",
+    icon: mychoice,
+    iconBg: "#E6DEDD",
+    date: "September 2026 – Present",
+    points: [
+      "Architected Policy-Pilot, an AI-driven document validation service using Django, Celery, and Redis that parses complex insurance PDFs into structured data, reducing manual processing latency by 60%.",
+    ],
+  },
+  {
     title: "Full Stack Developer",
     company_name: "MyChoice Financials (InsurTech Startup)",
     icon: mychoice,
     iconBg: "#E6DEDD",
-    date: "September 2025 – Present",
+    date: "September 2025 – August 2026",
     points: [
-      "Architected Policy-Pilot, an AI-driven document validation service using Django, Celery, and Redis that parses complex insurance PDFs into structured data, reducing manual processing latency by 60%.",
       "Implemented Google Gemini \"Computer Use\" capabilities for automated broker form filling, utilizing vision-language models to navigate third-party portals and synchronize extracted policy data with 95% accuracy.",
     ],
   },
