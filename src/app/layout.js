@@ -8,7 +8,7 @@ const inter = Inter({ subsets: ["latin"] });
 
 export const metadata = {
   title: "Purva Daga | AI & Software Engineer",
-  description: "Purva Daga is an AI & Software Engineer and Full-Stack Developer @ MyChoice, MEng AI/ML @ University of Waterloo.",
+  description: "Purva Daga is a Senior AI and Full-Stack Developer @ MyChoice, MEng AI/ML @ University of Waterloo.",
 };
 
 export const viewport = {
